@@ -2,98 +2,34 @@
 window.MACRO_OVERRIDE = {
   "updated": "2026-12-31",
   "data": {
-    "HK": {
-      "rate": 4.5,
-      "ytd": -13.72
-    },
-    "GB": {
-      "rate": 4.0,
-      "yield10y": 5.14,
-      "ytd": 10.14,
+    "EG": {
+      "rate": 20.0,
       "commodity": {
         "ticker": "BZ=F",
         "name": "Brent Crude",
-        "price": 89.49,
-        "change_pct": -0.73
+        "price": 90.26,
+        "change_pct": 0.12
       }
     },
-    "IE": {
-      "rate": 2.9,
-      "yield10y": 3.44,
-      "ytd": 12.52
-    },
-    "BR": {
-      "rate": 13.75,
-      "ytd": 4.71,
-      "commodity": {
-        "ticker": "ZS=F",
-        "name": "Soybeans",
-        "price": 1268.5,
-        "change_pct": 0.93
-      }
-    },
-    "CA": {
-      "rate": 2.75,
-      "yield10y": 3.84,
-      "ytd": 10.17,
-      "commodity": {
-        "ticker": "CL=F",
-        "name": "WTI Crude",
-        "price": 80.56,
-        "change_pct": 0.84
-      }
-    },
-    "ZA": {
-      "rate": 7.25,
+    "AU": {
+      "rate": 4.85,
+      "yield10y": 4.87,
+      "ytd": 3.06,
       "commodity": {
         "ticker": "GC=F",
         "name": "Gold",
-        "price": 3590.8,
-        "change_pct": -0.34
+        "price": 3588.9,
+        "change_pct": -0.39
       }
     },
-    "CL": {
-      "rate": 4.75,
-      "commodity": {
-        "ticker": "HG=F",
-        "name": "Copper",
-        "price": 6.03,
-        "change_pct": 11.76
-      }
+    "RO": {
+      "rate": 6.5
     },
-    "ES": {
-      "rate": 2.9,
-      "yield10y": 3.86,
-      "ytd": 11.6
+    "PK": {
+      "rate": 12.0
     },
-    "NG": {
-      "rate": 23.0,
-      "commodity": {
-        "ticker": "BZ=F",
-        "name": "Brent Crude",
-        "price": 89.49,
-        "change_pct": -0.73
-      }
-    },
-    "PE": {
-      "rate": 4.5,
-      "commodity": {
-        "ticker": "HG=F",
-        "name": "Copper",
-        "price": 6.03,
-        "change_pct": 11.76
-      }
-    },
-    "NO": {
-      "rate": 4.5,
-      "yield10y": 4.4,
-      "commodity": {
-        "ticker": "BZ=F",
-        "name": "Brent Crude",
-        "price": 89.49,
-        "change_pct": -0.73
-      },
-      "ytd": 24.18
+    "PL": {
+      "rate": 3.75
     },
     "ID": {
       "rate": 6.25,
@@ -101,84 +37,54 @@ window.MACRO_OVERRIDE = {
       "commodity": {
         "ticker": "NG=F",
         "name": "Natural Gas",
-        "price": 2.68,
-        "change_pct": -10.21
+        "price": 2.7,
+        "change_pct": -9.71
       }
     },
-    "SG": {
-      "ytd": 4.34
+    "DK": {
+      "rate": 2.35,
+      "yield10y": 3.09,
+      "ytd": 10.95
     },
-    "AR": {
-      "rate": 29.0,
-      "ytd": -10.97,
+    "IL": {
+      "rate": 3.25,
+      "ytd": 14.5
+    },
+    "NG": {
+      "rate": 23.0,
       "commodity": {
-        "ticker": "ZS=F",
-        "name": "Soybeans",
-        "price": 1268.5,
-        "change_pct": 0.93
-      }
-    },
-    "HU": {
-      "rate": 5.5
-    },
-    "MX": {
-      "rate": 6.25,
-      "yield10y": 9.36,
-      "ytd": 10.26,
-      "commodity": {
-        "ticker": "CL=F",
-        "name": "WTI Crude",
-        "price": 80.56,
-        "change_pct": 0.84
+        "ticker": "BZ=F",
+        "name": "Brent Crude",
+        "price": 90.26,
+        "change_pct": 0.12
       }
     },
     "TW": {
       "rate": 2.0,
       "ytd": 33.14
     },
-    "CN": {
-      "rate": 3.0,
-      "ytd": -4.0
+    "AT": {
+      "rate": 2.9,
+      "yield10y": 3.55,
+      "ytd": 20.36
     },
-    "UA": {
-      "rate": 16.0
-    },
-    "CZ": {
-      "rate": 4.0
-    },
-    "IN": {
-      "rate": 6.0,
-      "yield10y": 7.3,
-      "ytd": -3.2,
-      "commodity": {
-        "ticker": "GC=F",
-        "name": "Gold",
-        "price": 3590.8,
-        "change_pct": -0.34
-      }
-    },
-    "VN": {
+    "PE": {
       "rate": 4.5,
       "commodity": {
-        "ticker": "KC=F",
-        "name": "Coffee",
-        "price": 281.5,
-        "change_pct": -2.19
+        "ticker": "HG=F",
+        "name": "Copper",
+        "price": 6.03,
+        "change_pct": 11.7
       }
     },
-    "US": {
-      "rate": 4.25,
-      "yield10y": 5.19,
-      "ytd": 5.44,
+    "AE": {
+      "rate": 4.15,
       "commodity": {
-        "ticker": "CL=F",
-        "name": "WTI Crude",
-        "price": 80.56,
-        "change_pct": 0.84
+        "ticker": "BZ=F",
+        "name": "Brent Crude",
+        "price": 90.26,
+        "change_pct": 0.12
       }
-    },
-    "KE": {
-      "rate": 8.75
     },
     "CH": {
       "rate": 0.0,
@@ -187,21 +93,32 @@ window.MACRO_OVERRIDE = {
       "commodity": {
         "ticker": "GC=F",
         "name": "Gold",
-        "price": 3590.8,
-        "change_pct": -0.34
+        "price": 3588.9,
+        "change_pct": -0.39
       }
     },
-    "TH": {
-      "rate": 1.0,
-      "ytd": 23.33
+    "TR": {
+      "rate": 36.0,
+      "ytd": 0.16,
+      "commodity": {
+        "ticker": "GC=F",
+        "name": "Gold",
+        "price": 3588.9,
+        "change_pct": -0.39
+      }
     },
-    "NZ": {
-      "rate": 3.0,
-      "yield10y": 4.75,
-      "ytd": 7.5
+    "AR": {
+      "rate": 29.0,
+      "ytd": -10.97,
+      "commodity": {
+        "ticker": "ZS=F",
+        "name": "Soybeans",
+        "price": 1268.75,
+        "change_pct": 0.95
+      }
     },
-    "RO": {
-      "rate": 6.5
+    "SG": {
+      "ytd": 4.34
     },
     "IT": {
       "rate": 2.9,
@@ -211,28 +128,12 @@ window.MACRO_OVERRIDE = {
     "NL": {
       "rate": 2.9,
       "yield10y": 3.41,
-      "ytd": 18.53
+      "ytd": 18.54
     },
-    "PH": {
-      "rate": 5.75,
-      "ytd": 4.39
-    },
-    "PL": {
-      "rate": 3.75
-    },
-    "RU": {
-      "rate": 14.0,
-      "commodity": {
-        "ticker": "BZ=F",
-        "name": "Brent Crude",
-        "price": 89.49,
-        "change_pct": -0.73
-      }
-    },
-    "AT": {
+    "FI": {
       "rate": 2.9,
-      "yield10y": 3.56,
-      "ytd": 20.36
+      "yield10y": 3.67,
+      "ytd": 9.79
     },
     "MY": {
       "rate": 2.75,
@@ -240,24 +141,189 @@ window.MACRO_OVERRIDE = {
       "commodity": {
         "ticker": "NG=F",
         "name": "Natural Gas",
-        "price": 2.68,
-        "change_pct": -10.21
+        "price": 2.7,
+        "change_pct": -9.71
       }
+    },
+    "GR": {
+      "rate": 2.9,
+      "yield10y": 4.23,
+      "ytd": 16.8
+    },
+    "CO": {
+      "rate": 12.5,
+      "commodity": {
+        "ticker": "KC=F",
+        "name": "Coffee",
+        "price": 281.45,
+        "change_pct": -2.21
+      }
+    },
+    "CZ": {
+      "rate": 4.0
+    },
+    "PH": {
+      "rate": 5.75,
+      "ytd": 4.39
+    },
+    "IE": {
+      "rate": 2.9,
+      "yield10y": 3.44,
+      "ytd": 12.52
+    },
+    "UA": {
+      "rate": 16.0
+    },
+    "HU": {
+      "rate": 5.5
+    },
+    "NO": {
+      "rate": 4.5,
+      "yield10y": 4.4,
+      "commodity": {
+        "ticker": "BZ=F",
+        "name": "Brent Crude",
+        "price": 90.26,
+        "change_pct": 0.12
+      },
+      "ytd": 24.18
+    },
+    "BD": {
+      "rate": 9.5
+    },
+    "JP": {
+      "rate": 1.5,
+      "yield10y": 2.77,
+      "ytd": 17.8
+    },
+    "CN": {
+      "rate": 3.0,
+      "ytd": -4.0
+    },
+    "FR": {
+      "rate": 2.9,
+      "yield10y": 4.73,
+      "ytd": 2.56
+    },
+    "KR": {
+      "rate": 3.25,
+      "ytd": 20.14
+    },
+    "ZA": {
+      "rate": 7.25,
+      "commodity": {
+        "ticker": "GC=F",
+        "name": "Gold",
+        "price": 3588.9,
+        "change_pct": -0.39
+      }
+    },
+    "MX": {
+      "rate": 6.25,
+      "yield10y": 9.36,
+      "ytd": 10.0,
+      "commodity": {
+        "ticker": "CL=F",
+        "name": "WTI Crude",
+        "price": 80.64,
+        "change_pct": 0.94
+      }
+    },
+    "KE": {
+      "rate": 8.75
+    },
+    "SE": {
+      "rate": 2.0,
+      "yield10y": 3.04,
+      "ytd": 17.34
+    },
+    "BE": {
+      "rate": 2.9,
+      "yield10y": 4.33,
+      "ytd": 21.99
     },
     "DE": {
       "rate": 2.9,
       "yield10y": 3.29,
       "ytd": 8.34
     },
-    "AU": {
-      "rate": 4.85,
-      "yield10y": 4.87,
-      "ytd": 3.06,
+    "GB": {
+      "rate": 4.0,
+      "yield10y": 5.14,
+      "ytd": 10.14,
+      "commodity": {
+        "ticker": "BZ=F",
+        "name": "Brent Crude",
+        "price": 90.26,
+        "change_pct": 0.12
+      }
+    },
+    "ES": {
+      "rate": 2.9,
+      "yield10y": 3.86,
+      "ytd": 11.87
+    },
+    "TH": {
+      "rate": 1.0,
+      "ytd": 23.33
+    },
+    "CL": {
+      "rate": 4.75,
+      "commodity": {
+        "ticker": "HG=F",
+        "name": "Copper",
+        "price": 6.03,
+        "change_pct": 11.7
+      }
+    },
+    "BR": {
+      "rate": 13.75,
+      "ytd": 4.71,
+      "commodity": {
+        "ticker": "ZS=F",
+        "name": "Soybeans",
+        "price": 1268.75,
+        "change_pct": 0.95
+      }
+    },
+    "NZ": {
+      "rate": 3.0,
+      "yield10y": 4.75,
+      "ytd": 7.5
+    },
+    "HK": {
+      "rate": 4.5,
+      "ytd": -13.72
+    },
+    "CA": {
+      "rate": 2.75,
+      "yield10y": 3.83,
+      "ytd": 10.32,
+      "commodity": {
+        "ticker": "CL=F",
+        "name": "WTI Crude",
+        "price": 80.64,
+        "change_pct": 0.94
+      }
+    },
+    "IN": {
+      "rate": 6.0,
+      "yield10y": 7.3,
+      "ytd": -4.08,
       "commodity": {
         "ticker": "GC=F",
         "name": "Gold",
-        "price": 3590.8,
-        "change_pct": -0.34
+        "price": 3588.9,
+        "change_pct": -0.39
+      }
+    },
+    "RU": {
+      "rate": 14.0,
+      "commodity": {
+        "ticker": "BZ=F",
+        "name": "Brent Crude",
+        "price": 90.26,
+        "change_pct": 0.12
       }
     },
     "PT": {
@@ -265,25 +331,25 @@ window.MACRO_OVERRIDE = {
       "yield10y": 3.74,
       "ytd": 17.08
     },
-    "BD": {
-      "rate": 9.5
+    "US": {
+      "rate": 4.25,
+      "yield10y": 5.22,
+      "ytd": 5.94,
+      "commodity": {
+        "ticker": "CL=F",
+        "name": "WTI Crude",
+        "price": 80.64,
+        "change_pct": 0.94
+      }
     },
-    "PK": {
-      "rate": 12.0
-    },
-    "GR": {
-      "rate": 2.9,
-      "yield10y": 4.23,
-      "ytd": 16.85
-    },
-    "DK": {
-      "rate": 2.35,
-      "yield10y": 3.09,
-      "ytd": 10.95
-    },
-    "KR": {
-      "rate": 3.25,
-      "ytd": 20.14
+    "VN": {
+      "rate": 4.5,
+      "commodity": {
+        "ticker": "KC=F",
+        "name": "Coffee",
+        "price": 281.45,
+        "change_pct": -2.21
+      }
     },
     "SA": {
       "rate": 4.75,
@@ -291,74 +357,8 @@ window.MACRO_OVERRIDE = {
       "commodity": {
         "ticker": "BZ=F",
         "name": "Brent Crude",
-        "price": 89.49,
-        "change_pct": -0.73
-      }
-    },
-    "SE": {
-      "rate": 2.0,
-      "yield10y": 3.04,
-      "ytd": 17.34
-    },
-    "FR": {
-      "rate": 2.9,
-      "yield10y": 4.73,
-      "ytd": 2.23
-    },
-    "CO": {
-      "rate": 12.5,
-      "commodity": {
-        "ticker": "KC=F",
-        "name": "Coffee",
-        "price": 281.5,
-        "change_pct": -2.19
-      }
-    },
-    "IL": {
-      "rate": 3.25,
-      "ytd": 13.58
-    },
-    "BE": {
-      "rate": 2.9,
-      "yield10y": 4.33,
-      "ytd": 22.05
-    },
-    "AE": {
-      "rate": 4.15,
-      "commodity": {
-        "ticker": "BZ=F",
-        "name": "Brent Crude",
-        "price": 89.49,
-        "change_pct": -0.73
-      }
-    },
-    "TR": {
-      "rate": 36.0,
-      "ytd": 2.3,
-      "commodity": {
-        "ticker": "GC=F",
-        "name": "Gold",
-        "price": 3590.8,
-        "change_pct": -0.34
-      }
-    },
-    "FI": {
-      "rate": 2.9,
-      "yield10y": 3.67,
-      "ytd": 9.79
-    },
-    "JP": {
-      "rate": 1.5,
-      "yield10y": 2.77,
-      "ytd": 17.8
-    },
-    "EG": {
-      "rate": 20.0,
-      "commodity": {
-        "ticker": "BZ=F",
-        "name": "Brent Crude",
-        "price": 89.49,
-        "change_pct": -0.73
+        "price": 90.26,
+        "change_pct": 0.12
       }
     }
   }
